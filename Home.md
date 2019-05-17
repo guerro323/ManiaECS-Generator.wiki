@@ -1,0 +1,1 @@
+There is no wiki here, please go the [Documentation](https://github.com/guerro323/ManiaECS-Generator/tree/master/Documentations) instead!
